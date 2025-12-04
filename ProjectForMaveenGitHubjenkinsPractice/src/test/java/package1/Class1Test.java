@@ -9,6 +9,6 @@ public class Class1Test {
 	public void Class1() {
 
 		Reporter.log("*******Hi vennela********", true);
-
+		Reporter.log("*******Hi vennela********", true);
 	}
 }
